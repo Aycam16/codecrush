@@ -32,15 +32,10 @@ class _HistoryScreenState extends State<HistoryScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final hasClassic = _progressList.any((p) => p.lessonId == 'classic_mode');
-    final hasRun = _progressList.any((p) => p.lessonId == 'run_mode');
-
-    final classicScore = hasClassic
-        ? _progressList.firstWhere((p) => p.lessonId == 'classic_mode').score
-        : 0;
-    final runScore = hasRun
-        ? _progressList.firstWhere((p) => p.lessonId == 'run_mode').score
-        : 0;
+    final historyEntries = List<PlayerProgress>.from(_progressList)
+      ..sort((a, b) => b.updatedAt
+          ?.compareTo(a.updatedAt ?? DateTime.fromMillisecondsSinceEpoch(0))
+          ?? 0);
 
     return Scaffold(
       backgroundColor: AppColors.darkBackground,
@@ -61,15 +56,16 @@ class _HistoryScreenState extends State<HistoryScreen> {
                   vertical: 16,
                 ),
                 children: [
-                  const _SectionTitle(title: 'High Scores'),
+                  const _SectionTitle(title: 'History'),
                   if (_progressList.isEmpty)
                     const _EmptyState()
-                  else ...[
-                    if (hasClassic)
-                      _ScoreCard(title: 'Word Mode', score: classicScore, icon: Icons.text_fields),
-                    if (hasRun)
-                      _ScoreCard(title: 'Run Mode', score: runScore, icon: Icons.directions_run),
-                  ],
+                  else ...historyEntries.map(
+                    (progress) => _ScoreCard(
+                      title: _titleForProgress(progress),
+                      scoreLabel: _scoreLabelForProgress(progress),
+                      icon: _iconForProgress(progress),
+                    ),
+                  ),
                 ],
               ),
             ),
@@ -210,15 +206,68 @@ class _BottomNav extends StatelessWidget {
   }
 }
 
+String _titleForProgress(PlayerProgress progress) {
+  switch (progress.lessonId) {
+    case 'classic_mode':
+      return 'Word Mode';
+    case 'run_mode':
+      return 'Run Mode';
+    case 'binary_mode':
+      return 'Binary Mode';
+    case 'shoot_mode':
+      return 'Shoot Mode';
+    default:
+      if (progress.lessonId.startsWith('lesson_')) {
+        final id = int.tryParse(progress.lessonId.split('_').last);
+        return id != null ? 'Lesson $id' : 'Lesson';
+      }
+      return 'Progress';
+  }
+}
+
+String _scoreLabelForProgress(PlayerProgress progress) {
+  switch (progress.lessonId) {
+    case 'classic_mode':
+    case 'run_mode':
+      return '${progress.score} WPM';
+    case 'binary_mode':
+    case 'shoot_mode':
+      return '${progress.score} pts';
+    default:
+      if (progress.lessonId.startsWith('lesson_')) {
+        return '${progress.score}%';
+      }
+      return progress.score.toString();
+  }
+}
+
+IconData _iconForProgress(PlayerProgress progress) {
+  switch (progress.lessonId) {
+    case 'classic_mode':
+      return Icons.text_fields;
+    case 'run_mode':
+      return Icons.directions_run;
+    case 'binary_mode':
+      return Icons.memory;
+    case 'shoot_mode':
+      return Icons.sports_esports;
+    default:
+      if (progress.lessonId.startsWith('lesson_')) {
+        return Icons.school;
+      }
+      return Icons.history;
+  }
+}
+
 class _ScoreCard extends StatelessWidget {
   const _ScoreCard({
     required this.title,
-    required this.score,
+    required this.scoreLabel,
     required this.icon,
   });
 
   final String title;
-  final int score;
+  final String scoreLabel;
   final IconData icon;
 
   @override
@@ -263,7 +312,7 @@ class _ScoreCard extends StatelessWidget {
             ),
           ),
           Text(
-            '$score WPM',
+            scoreLabel,
             style: Theme.of(context).textTheme.titleLarge?.copyWith(
               color: AppColors.white,
             ),

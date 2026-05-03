@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../../app/settings/app_settings.dart';
 import '../../app/theme/app_colors.dart';
+import 'about_screen.dart';
+import 'help_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -47,15 +49,39 @@ class SettingsScreen extends StatelessWidget {
             _SettingCard(
               child: Row(
                 children: [
-                  Text('VOLUME', style: Theme.of(context).textTheme.bodyMedium),
-                  const SizedBox(width: 16),
-                  Expanded(
-                    child: Slider(
-                      value: settings.volume,
-                      onChanged: settings.setVolume,
-                      activeColor: accentColor,
-                      inactiveColor: AppColors.black25,
-                    ),
+                  Text('MUSIC', style: Theme.of(context).textTheme.bodyMedium),
+                  const Spacer(),
+                  Switch.adaptive(
+                    value: settings.musicEnabled,
+                    onChanged: settings.setMusicEnabled,
+                    activeColor: accentColor,
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 12),
+            _SettingCard(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Text('MUSIC VOLUME', style: Theme.of(context).textTheme.bodyMedium),
+                      const Spacer(),
+                      Text(
+                        settings.volume > 0.5 ? 'High' : 'Low',
+                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                              color: AppColors.white50,
+                            ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 8),
+                  Slider(
+                    value: settings.volume,
+                    onChanged: settings.setVolume,
+                    activeColor: accentColor,
+                    inactiveColor: AppColors.black25,
                   ),
                 ],
               ),
@@ -64,22 +90,44 @@ class SettingsScreen extends StatelessWidget {
             const _SectionTitle(title: 'Support'),
             const SizedBox(height: 12),
             _SettingCard(
-              child: Row(
-                children: [
-                  Text('HELP', style: Theme.of(context).textTheme.bodyMedium),
-                  const Spacer(),
-                  const Icon(Icons.chevron_right, color: AppColors.white50),
-                ],
+              child: InkWell(
+                borderRadius: BorderRadius.circular(16),
+                onTap: () {
+                  Navigator.of(context).push(
+                    MaterialPageRoute(builder: (_) => const HelpScreen()),
+                  );
+                },
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 14),
+                  child: Row(
+                    children: [
+                      Text('HELP', style: Theme.of(context).textTheme.bodyMedium),
+                      const Spacer(),
+                      const Icon(Icons.chevron_right, color: AppColors.white50),
+                    ],
+                  ),
+                ),
               ),
             ),
             const SizedBox(height: 12),
             _SettingCard(
-              child: Row(
-                children: [
-                  Text('ABOUT', style: Theme.of(context).textTheme.bodyMedium),
-                  const Spacer(),
-                  const Icon(Icons.chevron_right, color: AppColors.white50),
-                ],
+              child: InkWell(
+                borderRadius: BorderRadius.circular(16),
+                onTap: () {
+                  Navigator.of(context).push(
+                    MaterialPageRoute(builder: (_) => const AboutScreen()),
+                  );
+                },
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 14),
+                  child: Row(
+                    children: [
+                      Text('ABOUT', style: Theme.of(context).textTheme.bodyMedium),
+                      const Spacer(),
+                      const Icon(Icons.chevron_right, color: AppColors.white50),
+                    ],
+                  ),
+                ),
               ),
             ),
           ],

@@ -4,12 +4,13 @@ import 'package:path_provider/path_provider.dart';
 import 'dart:io';
 import 'player_progress.dart';
 import 'course.dart';
+import 'question.dart';
 
 part 'seed_data.dart';
 
 class DatabaseHelper {
   static const _databaseName = "PlayerProgress.db";
-  static const _databaseVersion = 5; // expanded seed_data.dart
+  static const _databaseVersion = 7; // added questions table and refreshed seed data
 
   static const tableProgress = 'player_progress';
 
@@ -21,6 +22,7 @@ class DatabaseHelper {
 
   static const tableCourses = 'courses';
   static const tableCourseContents = 'course_contents';
+  static const tableQuestions = 'questions';
 
   // Singleton
   DatabaseHelper._privateConstructor();
@@ -68,6 +70,22 @@ class DatabaseHelper {
       await db.delete(tableCourses);
       await _seedCourses(db);
     }
+    if (oldVersion < 6) {
+      // Create questions table and seed questions for existing data
+      await db.execute('''CREATE TABLE $tableQuestions (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        content_id INTEGER NOT NULL,
+        question_text TEXT NOT NULL,
+        correct_answer TEXT NOT NULL,
+        options TEXT NOT NULL,
+        FOREIGN KEY (content_id) REFERENCES $tableCourseContents (id) ON DELETE CASCADE
+      )''');
+      await _seedQuestions(db);
+    }
+    if (oldVersion < 7) {
+      await db.delete(tableQuestions);
+      await _seedQuestions(db);
+    }
   }
 
   Future _createCourseTables(Database db) async {
@@ -96,7 +114,17 @@ class DatabaseHelper {
           )
           ''');
 
+    await db.execute('''CREATE TABLE $tableQuestions (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      content_id INTEGER NOT NULL,
+      question_text TEXT NOT NULL,
+      correct_answer TEXT NOT NULL,
+      options TEXT NOT NULL,
+      FOREIGN KEY (content_id) REFERENCES $tableCourseContents (id) ON DELETE CASCADE
+    )''');
+
     await _seedCourses(db);
+    await _seedQuestions(db);
   }
 
   /// Reads all courses from [_kCourses] (defined in seed_data.dart)
@@ -136,6 +164,48 @@ class DatabaseHelper {
       whereArgs: [courseId],
     );
     return List.generate(maps.length, (i) => CourseContent.fromMap(maps[i]));
+  }
+
+  Future<List<Question>> getQuestionsForContent(int contentId) async {
+    Database db = await instance.database;
+    List<Map<String, dynamic>> maps = await db.query(
+      tableQuestions,
+      where: 'content_id = ?',
+      whereArgs: [contentId],
+    );
+    return List.generate(maps.length, (i) => Question.fromMap(maps[i]));
+  }
+
+  Future _seedQuestions(Database db) async {
+    for (final courseDef in _kCourses) {
+      final contents =
+          List<Map<String, dynamic>>.from(courseDef['contents'] as List);
+      final courseMap = Map<String, dynamic>.from(courseDef)
+        ..remove('contents');
+
+      // Query to get course ID
+      final courses = await db.query(tableCourses, where: 'title = ?', whereArgs: [courseDef['title']]);
+      if (courses.isEmpty) continue;
+      final courseId = courses.first['id'] as int;
+
+      // Get content IDs
+      final allContents = await db.query(tableCourseContents, where: 'course_id = ?', whereArgs: [courseId]);
+      
+      for (int i = 0; i < allContents.length && i < contents.length; i++) {
+        final contentId = allContents[i]['id'] as int;
+        final contentDef = contents[i];
+        final questions = (contentDef['questions'] as List?) ?? [];
+
+        for (final question in questions) {
+          await db.insert(tableQuestions, {
+            'content_id': contentId,
+            'question_text': question['question'] ?? '',
+            'correct_answer': question['correct'] ?? '',
+            'options': (question['options'] as List? ?? []).join('||'),
+          });
+        }
+      }
+    }
   }
 
   // ── Progress methods ───────────────────────────────────────────────────

@@ -16,26 +16,48 @@ class MainApp extends StatefulWidget {
 }
 
 class _MainAppState extends State<MainApp> {
-  late final AppSettings _settings;
+  late Future<AppSettings> _settingsFuture;
 
   @override
   void initState() {
     super.initState();
-    _settings = AppSettings();
+    _settingsFuture = AppSettings.load();
   }
 
   @override
   Widget build(BuildContext context) {
-    return AppSettingsScope(
-      settings: _settings,
-      child: AnimatedBuilder(
-        animation: _settings,
-        builder: (context, _) => MaterialApp(
-          debugShowCheckedModeBanner: false,
-          theme: AppTheme.dark(accentColor: _settings.accentColor),
-          home: const SplashScreen(),
-        ),
-      ),
+    return FutureBuilder<AppSettings>(
+      future: _settingsFuture,
+      builder: (context, snapshot) {
+        if (snapshot.connectionState == ConnectionState.waiting) {
+          return const MaterialApp(
+            debugShowCheckedModeBanner: false,
+            home: Scaffold(
+              body: Center(child: CircularProgressIndicator()),
+            ),
+          );
+        }
+        if (snapshot.hasError) {
+          return const MaterialApp(
+            debugShowCheckedModeBanner: false,
+            home: Scaffold(
+              body: Center(child: Text('Error loading settings')),
+            ),
+          );
+        }
+        final settings = snapshot.data!;
+        return AppSettingsScope(
+          settings: settings,
+          child: AnimatedBuilder(
+            animation: settings,
+            builder: (context, _) => MaterialApp(
+              debugShowCheckedModeBanner: false,
+              theme: AppTheme.dark(accentColor: settings.accentColor),
+              home: const SplashScreen(),
+            ),
+          ),
+        );
+      },
     );
   }
 }

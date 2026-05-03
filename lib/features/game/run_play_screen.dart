@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../../app/audio/game_audio_manager.dart';
 import '../../app/database/database_helper.dart';
 import '../../app/database/player_progress.dart';
 import '../../app/settings/app_settings.dart';
@@ -52,6 +53,9 @@ class _RunPlayScreenState extends State<RunPlayScreen>
   final _focusNode = FocusNode();
   final _rng = Random();
 
+  bool _audioStarted = false;
+  AppSettings? _settings;
+
   // Game state
   Timer? _gameTimer;
   int _secondsLeft = _durationSeconds;
@@ -68,6 +72,26 @@ class _RunPlayScreenState extends State<RunPlayScreen>
   late final AnimationController _flashCtrl;
   late final Animation<double> _bounceAnim;
   late final Animation<double> _flashAnim;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (!_audioStarted) {
+      _audioStarted = true;
+      _settings = AppSettingsScope.of(context);
+      _settings?.addListener(_onSettingsChanged);
+      GameAudioManager.instance.play(_settings?.volume ?? 0);
+    }
+  }
+
+  void _onSettingsChanged() {
+    if (_settings == null) return;
+    if (_settings!.musicEnabled && _settings!.volume > 0) {
+      GameAudioManager.instance.play(_settings!.volume);
+    } else {
+      GameAudioManager.instance.stop();
+    }
+  }
 
   @override
   void initState() {
@@ -97,6 +121,8 @@ class _RunPlayScreenState extends State<RunPlayScreen>
 
   @override
   void dispose() {
+    _settings?.removeListener(_onSettingsChanged);
+    GameAudioManager.instance.stop();
     _gameTimer?.cancel();
     _inputCtrl.dispose();
     _focusNode.dispose();
@@ -271,7 +297,7 @@ class _RunPlayScreenState extends State<RunPlayScreen>
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: AnimatedBuilder(
                 animation: _bgCtrl,
-                builder: (_, __) {
+                builder: (_, _) {
                   return ClipRRect(
                     borderRadius: BorderRadius.circular(16),
                     child: SizedBox(
@@ -286,7 +312,7 @@ class _RunPlayScreenState extends State<RunPlayScreen>
                               right: 14,
                               child: AnimatedBuilder(
                                 animation: _flashAnim,
-                                builder: (_, __) {
+                                builder: (_, _) {
                                   return Container(
                                     padding: const EdgeInsets.symmetric(
                                       horizontal: 12,
@@ -321,7 +347,7 @@ class _RunPlayScreenState extends State<RunPlayScreen>
                               left: 50,
                               child: AnimatedBuilder(
                                 animation: _bounceAnim,
-                                builder: (_, __) => Transform.translate(
+                                builder: (_, _) => Transform.translate(
                                   offset: Offset(0, _bounceAnim.value),
                                   child: Text(
                                     player.emoji,
@@ -385,7 +411,7 @@ class _RunPlayScreenState extends State<RunPlayScreen>
                           width: 1.5,
                         ),
                       ),
-                      hintText: _currentTarget.substring(0, 1) + '...',
+                      hintText: '${_currentTarget.substring(0, 1)}...',
                       hintStyle: TextStyle(color: AppColors.white50),
                       contentPadding: const EdgeInsets.symmetric(
                         horizontal: 16,

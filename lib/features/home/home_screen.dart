@@ -4,6 +4,7 @@ import '../../app/theme/app_colors.dart';
 import '../game/binary_setup_screen.dart';
 import '../game/game_setup_screen.dart';
 import '../game/run_setup_screen.dart';
+import '../game/shoot_play_screen.dart';
 import '../history/history_screen.dart';
 import '../lessons/lessons_screen.dart';
 import '../settings/settings_screen.dart';
@@ -26,16 +27,18 @@ class HomeScreen extends StatelessWidget {
               },
             ),
             const SizedBox(height: 20),
-            Expanded(
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 24),
-                child: GridView.count(
-                  crossAxisCount: 2,
-                  mainAxisSpacing: 16,
-                  crossAxisSpacing: 16,
-                  childAspectRatio: 152 / 107,
-                  physics: const NeverScrollableScrollPhysics(),
-                  children: [
+            Flexible(
+              child: Center(
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 24),
+                  child: GridView.count(
+                    shrinkWrap: true,
+                    crossAxisCount: 2,
+                    mainAxisSpacing: 16,
+                    crossAxisSpacing: 16,
+                    childAspectRatio: 152 / 107,
+                    physics: const NeverScrollableScrollPhysics(),
+                    children: [
                     _ModeTile(
                       title: 'ABC',
                       label: 'Word',
@@ -47,7 +50,6 @@ class HomeScreen extends StatelessWidget {
                         );
                       },
                     ),
-                    const _ModeTile(title: 'SEN', label: 'Sentence'),
                     _ModeTile(
                       title: '010',
                       label: 'Binary',
@@ -70,11 +72,23 @@ class HomeScreen extends StatelessWidget {
                         );
                       },
                     ),
-                    const _ModeTile(icon: Icons.sports_esports, label: 'Shoot'),
+                    _ModeTile(
+                      icon: Icons.sports_esports,
+                      label: 'Shoot',
+                      onTap: () {
+                        Navigator.of(context).push(
+                          MaterialPageRoute(
+                            builder: (_) => const ShootPlayScreen(),
+                          ),
+                        );
+                      },
+                    ),
                   ],
                 ),
               ),
             ),
+            ),
+
             _BottomNav(
               onLessonsTap: () {
                 Navigator.of(context).push(

@@ -4,8 +4,10 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../../app/audio/game_audio_manager.dart';
 import '../../app/database/database_helper.dart';
 import '../../app/database/player_progress.dart';
+import '../../app/settings/app_settings.dart';
 import '../../app/theme/app_colors.dart';
 
 // ── Challenge model ───────────────────────────────────────────────────────────
@@ -93,6 +95,9 @@ class _BinaryPlayScreenState extends State<BinaryPlayScreen>
   final _focusNode = FocusNode();
   final _rng = Random();
 
+  bool _audioStarted = false;
+  AppSettings? _settings;
+
   // Game state
   Timer? _gameTimer;
   int _secondsLeft = _maxSeconds;
@@ -110,6 +115,26 @@ class _BinaryPlayScreenState extends State<BinaryPlayScreen>
   late final AnimationController _pulseCtrl;
   late final Animation<double> _shakeAnim;
   late final Animation<double> _pulseAnim;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (!_audioStarted) {
+      _audioStarted = true;
+      _settings = AppSettingsScope.of(context);
+      _settings?.addListener(_onSettingsChanged);
+      GameAudioManager.instance.play(_settings?.volume ?? 0);
+    }
+  }
+
+  void _onSettingsChanged() {
+    if (_settings == null) return;
+    if (_settings!.musicEnabled && _settings!.volume > 0) {
+      GameAudioManager.instance.play(_settings!.volume);
+    } else {
+      GameAudioManager.instance.stop();
+    }
+  }
 
   @override
   void initState() {
@@ -143,6 +168,8 @@ class _BinaryPlayScreenState extends State<BinaryPlayScreen>
 
   @override
   void dispose() {
+    _settings?.removeListener(_onSettingsChanged);
+    GameAudioManager.instance.stop();
     _gameTimer?.cancel();
     _inputCtrl.dispose();
     _focusNode.dispose();
@@ -379,7 +406,7 @@ class _BinaryPlayScreenState extends State<BinaryPlayScreen>
                   // Background rain
                   AnimatedBuilder(
                     animation: _matrixCtrl,
-                    builder: (_, __) => CustomPaint(
+                    builder: (_, _) => CustomPaint(
                       painter: _MatrixRainPainter(t: _matrixCtrl.value),
                       child: const SizedBox.expand(),
                     ),

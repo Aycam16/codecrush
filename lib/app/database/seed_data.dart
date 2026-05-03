@@ -23,10 +23,82 @@ Key workspace areas:
 • Canvas — the infinite white space where you design. Zoom with Ctrl+Scroll or pinch-to-zoom on a trackpad.
 • Toolbar — runs across the top. Contains tools: Move (V), Frame (F), Shape (R), Pen (P), Text (T), and Hand (H).
 • Layers panel — the left sidebar lists every object on the canvas in a tree. Click the arrow to expand groups.
-• Properties panel — the right sidebar shows the selected element\'s fill, stroke, effects, and layout options.
+• Properties panel — the right sidebar shows the selected element's fill, stroke, effects, and layout options.
 • Assets panel — stores your components, local styles, and installed plugins.
 
-Start by pressing F to activate the Frame tool, then drag out a rectangle. In the right panel you\'ll see preset device sizes — click "iPhone 14" to snap to 390×844. This frame becomes your first screen.'''
+Start by pressing F to activate the Frame tool, then drag out a rectangle. In the right panel you'll see preset device sizes — click "iPhone 14" to snap to 390×844. This frame becomes your first screen.''',
+        'questions': [
+          {
+            'question': 'What is Figma?',
+            'correct': 'A browser-based design tool that auto-saves and is shareable via links',
+            'options': [
+              'A browser-based design tool that auto-saves and is shareable via links',
+              'A desktop-only design tool like Adobe XD',
+              'A programming language for web design',
+              'A cloud storage service for design files',
+            ],
+          },
+          {
+            'question': 'Which key activates the Frame tool?',
+            'correct': 'F',
+            'options': ['F', 'T', 'R', 'P'],
+          },
+          {
+            'question': 'What is the Layers panel?',
+            'correct': 'The left sidebar listing every object on canvas in a tree',
+            'options': [
+              'The left sidebar listing every object on canvas in a tree',
+              'The right sidebar showing element properties',
+              'The top toolbar with editing tools',
+              'The main infinite white canvas area',
+            ],
+          },
+          {
+            'question': 'Which panel stores components and styles?',
+            'correct': 'Assets panel',
+            'options': ['Assets panel', 'Layers panel', 'Properties panel', 'Toolbar'],
+          },
+          {
+            'question': 'How do you zoom on the canvas with a trackpad?',
+            'correct': 'Pinch or Ctrl+Scroll',
+            'options': ['Pinch or Ctrl+Scroll', 'Press F and drag', 'Press Z and click', 'Use Shift+Scroll'],
+          },
+          {
+            'question': 'What does Figma do with your file changes?',
+            'correct': 'It auto-saves them in the cloud',
+            'options': ['It auto-saves them in the cloud', 'It saves only when you press Save', 'It emails a copy to you', 'It stores only local drafts'],
+          },
+          {
+            'question': 'Which panel shows fill, stroke, and effects?',
+            'correct': 'Properties panel',
+            'options': ['Properties panel', 'Assets panel', 'Layers panel', 'Toolbar'],
+          },
+          {
+            'question': 'What is the Canvas in Figma?',
+            'correct': 'The design workspace where you create frames and shapes',
+            'options': [
+              'The design workspace where you create frames and shapes',
+              'The panel that lists all layers',
+              'The toolbar containing tools',
+              'The export settings area',
+            ],
+          },
+          {
+            'question': 'What does the Home screen let you do?',
+            'correct': 'Create a new Design File or open a FigJam board',
+            'options': [
+              'Create a new Design File or open a FigJam board',
+              'Export designs to PDF',
+              'Open the plugin store',
+              'Share the file with developers',
+            ],
+          },
+          {
+            'question': 'Which key opens the Text tool?',
+            'correct': 'T',
+            'options': ['T', 'F', 'R', 'P'],
+          },
+        ],
       },
       {
         'title': 'Frames, Groups, and Sections',
@@ -42,7 +114,69 @@ Frame vs. Group:
 
 Sections are a newer concept in Figma — large coloured regions that help you organise the canvas into zones like "Mobile Flows", "Tablet", or "Archive". Press Shift+S to create one. Sections appear below frames in the layers panel and are not exported.
 
-Pro tip: name your frames with a clear hierarchy like "Home / Feed / Card" to keep the layers panel readable as the project grows.'''
+Pro tip: name your frames with a clear hierarchy like "Home / Feed / Card" to keep the layers panel readable as the project grows.''',
+        'questions': [
+          {
+            'question': 'What keyboard shortcut creates a Frame?',
+            'correct': 'F',
+            'options': ['F', 'G', 'S', 'Ctrl+G'],
+          },
+          {
+            'question': 'Which shortcut wraps selected elements in a frame?',
+            'correct': 'Ctrl+Alt+G',
+            'options': ['Ctrl+Alt+G', 'Ctrl+G', 'Shift+G', 'Alt+G'],
+          },
+          {
+            'question': 'What is the key difference between Groups and Frames?',
+            'correct': 'Frames are containers with dimensions; Groups are loose collections',
+            'options': [
+              'Frames are containers with dimensions; Groups are loose collections',
+              'Groups are always circular; Frames are rectangular',
+              'Frames cannot clip contents; Groups can',
+              'Groups support Auto Layout; Frames do not',
+            ],
+          },
+          {
+            'question': 'How do you create a Section?',
+            'correct': 'Press Shift+S',
+            'options': ['Press Shift+S', 'Right-click and select Section', 'Press Alt+S', 'Ctrl+Shift+S'],
+          },
+          {
+            'question': 'What does Ctrl+G do in Figma?',
+            'correct': 'Creates a Group',
+            'options': ['Creates a Group', 'Creates a Frame', 'Creates a Section', 'Creates a Component'],
+          },
+          {
+            'question': 'Can Frames clip their contents?',
+            'correct': 'Yes, Frames can clip overflow',
+            'options': ['Yes, Frames can clip overflow', 'No, only Groups can clip', 'Only Sections can clip', 'Frames never clip contents'],
+          },
+          {
+            'question': 'Where do Sections appear in the layers panel?',
+            'correct': 'Below frames',
+            'options': ['Below frames', 'Above frames', 'Inside frames', 'In the toolbar'],
+          },
+          {
+            'question': 'Why are Sections useful?',
+            'correct': 'They organize the canvas into zones',
+            'options': [
+              'They organize the canvas into zones',
+              'They export designs automatically',
+              'They create animation links',
+              'They replace components',
+            ],
+          },
+          {
+            'question': 'Which command wraps selected elements into a frame?',
+            'correct': 'Ctrl+Alt+G',
+            'options': ['Ctrl+Alt+G', 'Ctrl+G', 'Shift+S', 'Alt+G'],
+          },
+          {
+            'question': 'Which type of element is best for layout control?',
+            'correct': 'Frame',
+            'options': ['Frame', 'Group', 'Section', 'Text box'],
+          },
+        ],
       },
       {
         'title': 'Shapes, Vectors, and the Pen Tool',
@@ -63,7 +197,84 @@ Select two shapes and choose the operation from the toolbar dropdown.
 
 The Pen Tool (P) lets you draw custom vector paths by placing anchor points. Click to create a straight corner; click and drag to create a curved Bezier point. Press Enter to finish the path, or press Escape to discard.
 
-After drawing, use the Edit Vector (Enter) mode to adjust individual points. Drag point handles to control curve tension. Double-click a segment to add a new point.'''
+After drawing, use the Edit Vector (Enter) mode to adjust individual points. Drag point handles to control curve tension. Double-click a segment to add a new point.''',
+        'questions': [
+          {
+            'question': 'Which key creates a perfect square?',
+            'correct': 'Hold Shift while dragging with Rectangle tool',
+            'options': [
+              'Hold Shift while dragging with Rectangle tool',
+              'Hold Alt while dragging',
+              'Hold Ctrl while dragging',
+              'Double-click the Rectangle tool',
+            ],
+          },
+          {
+            'question': 'What does the Union boolean operation do?',
+            'correct': 'Merges shapes into one outline',
+            'options': [
+              'Merges shapes into one outline',
+              'Cuts the top shape out of the bottom',
+              'Keeps only the overlapping area',
+              'Keeps only the non-overlapping area',
+            ],
+          },
+          {
+            'question': 'What key activates the Pen Tool?',
+            'correct': 'P',
+            'options': ['P', 'V', 'R', 'L'],
+          },
+          {
+            'question': 'What does the Subtract boolean operation do?',
+            'correct': 'Cuts the top shape out of the bottom',
+            'options': [
+              'Cuts the top shape out of the bottom',
+              'Merges shapes together',
+              'Keeps only overlapping area',
+              'Excludes the non-overlapping area',
+            ],
+          },
+          {
+            'question': 'Which key creates an ellipse?',
+            'correct': 'O',
+            'options': ['O', 'R', 'L', 'E'],
+          },
+          {
+            'question': 'Which shortcut draws a line?',
+            'correct': 'L',
+            'options': ['L', 'R', 'O', 'P'],
+          },
+          {
+            'question': 'What is the Pen Tool used for?',
+            'correct': 'Drawing custom vector paths with anchor points',
+            'options': [
+              'Drawing custom vector paths with anchor points',
+              'Creating text boxes',
+              'Moving objects',
+              'Applying color fills',
+            ],
+          },
+          {
+            'question': 'How do you enter vector edit mode?',
+            'correct': 'Press Enter',
+            'options': ['Press Enter', 'Press Esc', 'Press V', 'Press P'],
+          },
+          {
+            'question': 'What does double-clicking a segment do in vector edit?',
+            'correct': 'Adds a new anchor point',
+            'options': [
+              'Adds a new anchor point',
+              'Deletes the segment',
+              'Changes the color',
+              'Creates a group',
+            ],
+          },
+          {
+            'question': 'What tool shortcut creates a rectangle?',
+            'correct': 'R',
+            'options': ['R', 'O', 'P', 'L'],
+          },
+        ],
       },
       {
         'title': 'Text and Typography',
@@ -87,7 +298,74 @@ Text Styles let you save and reuse type settings. Click the four-dot grid icon i
 Resizing behaviour:
 • Auto width — box grows horizontally as you type.
 • Auto height — box grows vertically when content wraps.
-• Fixed size — text clips or overflows the defined box.'''
+• Fixed size — text clips or overflows the defined box.''',
+        'questions': [
+          {
+            'question': 'Which key activates the Text tool?',
+            'correct': 'T',
+            'options': ['T', 'A', 'F', 'S'],
+          },
+          {
+            'question': 'What is a comfortable line height for body text?',
+            'correct': '150%',
+            'options': ['120%', '140%', '150%', '200%'],
+          },
+          {
+            'question': 'How do you create a Text Style?',
+            'correct': 'Click the grid icon in Text section → "+"',
+            'options': [
+              'Click the grid icon in Text section → "+"',
+              'Right-click text and select Style',
+              'Press Ctrl+S on a text layer',
+              'Drag text to Assets panel',
+            ],
+          },
+          {
+            'question': 'Which property controls letter spacing?',
+            'correct': 'Letter spacing',
+            'options': ['Letter spacing', 'Font size', 'Line height', 'Paragraph spacing'],
+          },
+          {
+            'question': 'How do you create a fixed width text box?',
+            'correct': 'Click and drag with the Text tool',
+            'options': ['Click and drag with the Text tool', 'Press T twice', 'Double-click the canvas', 'Right-click the frame'],
+          },
+          {
+            'question': 'What does truncation mode do?',
+            'correct': 'Controls how overflow text is shown or hidden',
+            'options': [
+              'Controls how overflow text is shown or hidden',
+              'Changes font family',
+              'Applies text color',
+              'Resets text size',
+            ],
+          },
+          {
+            'question': 'Which panel lets you search Google Fonts?',
+            'correct': 'Properties panel',
+            'options': ['Properties panel', 'Assets panel', 'Layers panel', 'Toolbar'],
+          },
+          {
+            'question': 'What is a good font size for a heading?',
+            'correct': '32-48px',
+            'options': ['32-48px', '10-12px', '14-16px', '60-80px'],
+          },
+          {
+            'question': 'What does a Text Style save?',
+            'correct': 'Type settings like font, size, and weight',
+            'options': [
+              'Type settings like font, size, and weight',
+              'Page layout settings',
+              'Animation presets',
+              'Prototyping links',
+            ],
+          },
+          {
+            'question': 'Which key closes the Text tool input mode?',
+            'correct': 'Escape',
+            'options': ['Escape', 'Enter', 'Tab', 'Ctrl'],
+          },
+        ],
       },
       {
         'title': 'Components and Variants',
@@ -97,7 +375,7 @@ Creating a component:
 Select the layers you want to componentise and press Ctrl+Alt+K (Windows) / Cmd+Option+K (Mac). The frame turns purple and shows a diamond icon in the layers panel. The original becomes the Main Component; every copy you paste is an Instance.
 
 Overriding instances:
-Instances inherit the main component\'s structure but you can override text content, fills, images, and visibility without breaking the link. To reset an override, right-click the instance → "Reset all overrides".
+Instances inherit the main component's structure but you can override text content, fills, images, and visibility without breaking the link. To reset an override, right-click the instance → "Reset all overrides".
 
 Variants group multiple states of a component into one block:
 1. Create all states of your component (e.g., Button Default, Button Hover, Button Disabled).
@@ -111,7 +389,89 @@ In any instance, you can now switch the variant using the dropdown in the right 
 Component properties (added in Figma 2022):
 • Boolean — toggle a layer on/off (e.g., show/hide an icon).
 • Text — replace text content from the properties panel.
-• Instance swap — swap a nested component (e.g., replace an icon).'''
+• Instance swap — swap a nested component (e.g., replace an icon).''',
+        'questions': [
+          {
+            'question': 'What keyboard shortcut creates a component?',
+            'correct': 'Ctrl+Alt+K',
+            'options': ['Ctrl+Alt+K', 'Ctrl+Alt+C', 'Ctrl+K', 'Cmd+Option+K'],
+          },
+          {
+            'question': 'What color does a Main Component turn?',
+            'correct': 'Purple',
+            'options': ['Blue', 'Purple', 'Pink', 'Green'],
+          },
+          {
+            'question': 'How do you combine multiple states into variants?',
+            'correct': 'Select all states and click "Combine as variants"',
+            'options': [
+              'Select all states and click "Combine as variants"',
+              'Press Ctrl+V on each state',
+              'Right-click and select Combine',
+              'Double-click each state layer',
+            ],
+          },
+          {
+            'question': 'What is a Main Component?',
+            'correct': 'The original component that drives all instances',
+            'options': [
+              'The original component that drives all instances',
+              'A nested child component',
+              'A text layer used for headings',
+              'A special type of frame',
+            ],
+          },
+          {
+            'question': 'What happens when you edit the Main Component?',
+            'correct': 'All instances update automatically',
+            'options': [
+              'All instances update automatically',
+              'Only the selected instance changes',
+              'Nothing changes until you publish',
+              'A new component is created',
+            ],
+          },
+          {
+            'question': 'How do you reset overrides on an instance?',
+            'correct': 'Right-click instance and choose Reset all overrides',
+            'options': [
+              'Right-click instance and choose Reset all overrides',
+              'Press Ctrl+R on the instance',
+              'Delete and recreate the instance',
+              'Drag it back to the Main Component',
+            ],
+          },
+          {
+            'question': 'What does Instance swap allow you to do?',
+            'correct': 'Replace a nested component inside an instance',
+            'options': [
+              'Replace a nested component inside an instance',
+              'Swap the position of two frames',
+              'Change the component color',
+              'Convert a group into a component',
+            ],
+          },
+          {
+            'question': 'What is a Boolean property used for in variants?',
+            'correct': 'Toggling a layer on or off',
+            'options': ['Toggling a layer on or off', 'Changing text content', 'Resizing a frame', 'Merging two variants'],
+          },
+          {
+            'question': 'Which property format is valid for variant naming?',
+            'correct': 'State=Default',
+            'options': ['State=Default', 'DefaultState', 'Variant:Default', 'State-Default'],
+          },
+          {
+            'question': 'What can you do with variant dropdowns?',
+            'correct': 'Switch between different component states',
+            'options': [
+              'Switch between different component states',
+              'Create new frames',
+              'Export assets',
+              'Add text labels',
+            ],
+          },
+        ],
       },
       {
         'title': 'Auto Layout',
@@ -142,7 +502,89 @@ Sizing modes for children:
 
 Alignment: use the alignment grid in the right panel to control where children sit within the container — start, center, end, or space-between.
 
-Absolute position: any child can be taken out of the layout flow with "Absolute position" in the right panel. This pins it relative to the parent frame, useful for overlaying badges or floating buttons.'''
+Absolute position: any child can be taken out of the layout flow with "Absolute position" in the right panel. This pins it relative to the parent frame, useful for overlaying badges or floating buttons.''',
+        'questions': [
+          {
+            'question': 'What keyboard shortcut adds Auto Layout?',
+            'correct': 'Shift+A',
+            'options': ['Shift+A', 'Ctrl+A', 'Alt+L', 'Ctrl+L'],
+          },
+          {
+            'question': 'What does "Hug contents" do?',
+            'correct': 'The frame shrinks to fit its children',
+            'options': [
+              'The frame shrinks to fit its children',
+              'The frame stretches to fill its parent',
+              'The frame maintains a fixed size',
+              'The frame wraps content to new lines',
+            ],
+          },
+          {
+            'question': 'Which sizing mode makes a child stretch like flex: 1 in CSS?',
+            'correct': 'Fill container',
+            'options': ['Fixed', 'Fill container', 'Hug contents', 'Wrap'],
+          },
+          {
+            'question': 'What does "Fixed" sizing mode mean for the container?',
+            'correct': 'The frame stays the same size regardless of its children',
+            'options': [
+              'The frame stays the same size regardless of its children',
+              'The frame fits its children exactly',
+              'The frame stretches to fill the parent',
+              'The frame wraps content into rows',
+            ],
+          },
+          {
+            'question': 'What does "Fill container" do for a child?',
+            'correct': 'The child stretches to fill the available space',
+            'options': [
+              'The child stretches to fill the available space',
+              'The child keeps its own width',
+              'The child hides overflow',
+              'The child moves outside the frame',
+            ],
+          },
+          {
+            'question': 'What does absolute position do?',
+            'correct': 'Removes a child from the layout flow and pins it relative to the parent',
+            'options': [
+              'Removes a child from the layout flow and pins it relative to the parent',
+              'Fixes the frame to the canvas',
+              'Makes the child responsive to screen size',
+              'Groups the child with others',
+            ],
+          },
+          {
+            'question': 'How many padding values can you set in Auto Layout?',
+            'correct': 'Four',
+            'options': ['Four', 'Two', 'One', 'Six'],
+          },
+          {
+            'question': 'Which alignment options are available for children?',
+            'correct': 'Start, center, end, and space-between',
+            'options': [
+              'Start, center, end, and space-between',
+              'Top, middle, bottom, and stretch',
+              'Left, right, center, and justify',
+              'Auto, fixed, fill, and wrap',
+            ],
+          },
+          {
+            'question': 'What does "wrap" direction do in Auto Layout?',
+            'correct': 'Moves children to the next line when the container is full',
+            'options': [
+              'Moves children to the next line when the container is full',
+              'Stacks children on top of each other',
+              'Makes children fixed size',
+              'Reverses child order',
+            ],
+          },
+          {
+            'question': 'Which panel controls Auto Layout alignment and spacing?',
+            'correct': 'Right panel',
+            'options': ['Right panel', 'Left panel', 'Top toolbar', 'Layers panel'],
+          },
+        ],
       },
       {
         'title': 'Design Systems and Styles',
@@ -164,11 +606,113 @@ Publishing a library:
 In a dedicated "Design System" file, create all your components and styles, then go to Assets → click the book icon → "Publish styles and components". Any team member can now enable this library in their own files via the Assets panel → Libraries toggle.
 
 Versioning and branching:
-Use Figma Branches (Figma Organisation plan) to propose changes to the main library without breaking live files. Branches are like Git branches — merge them when approved.'''
+Use Figma Branches (Figma Organisation plan) to propose changes to the main library without breaking live files. Branches are like Git branches — merge them when approved.''',
+        'questions': [
+          {
+            'question': 'How do you create a style in Figma?',
+            'correct': 'Click the "+" next to the relevant section in the right panel',
+            'options': [
+              'Click the "+" next to the relevant section in the right panel',
+              'Press Ctrl+S on any element',
+              'Right-click and select Create Style',
+              'Drag element to Assets panel',
+            ],
+          },
+          {
+            'question': 'What naming convention is recommended for styles?',
+            'correct': 'Use slashes to create groups (e.g., Colors/Primary/500)',
+            'options': [
+              'Use slashes to create groups (e.g., Colors/Primary/500)',
+              'Use underscores only (e.g., Colors_Primary_500)',
+              'Use hyphens only (e.g., Colors-Primary-500)',
+              'No convention is needed',
+            ],
+          },
+          {
+            'question': 'What are Variables used for?',
+            'correct': 'Storing design tokens with different values per mode/collection',
+            'options': [
+              'Storing design tokens with different values per mode/collection',
+              'Creating animations in prototypes',
+              'Naming components',
+              'Exporting design files',
+            ],
+          },
+          {
+            'question': 'What is a design system?',
+            'correct': 'A set of reusable components, standards, and tokens',
+            'options': [
+              'A set of reusable components, standards, and tokens',
+              'A collection of export settings',
+              'A prototype for user testing',
+              'A gallery of images',
+            ],
+          },
+          {
+            'question': 'How do you publish a library?',
+            'correct': 'Use the Assets panel book icon and select Publish',
+            'options': [
+              'Use the Assets panel book icon and select Publish',
+              'Right-click the canvas and choose Publish',
+              'Press Ctrl+P',
+              'Drag styles to the library folder',
+            ],
+          },
+          {
+            'question': 'What kind of values can Variables store?',
+            'correct': 'Numbers, strings, booleans, or colours',
+            'options': [
+              'Numbers, strings, booleans, or colours',
+              'Only text values',
+              'Only colour values',
+              'Only image values',
+            ],
+          },
+          {
+            'question': 'Why use slashes in style names?',
+            'correct': 'To group related styles logically',
+            'options': [
+              'To group related styles logically',
+              'To make names shorter',
+              'To create animation sequences',
+              'To export styles faster',
+            ],
+          },
+          {
+            'question': 'Can team members enable a published library from Assets?',
+            'correct': 'Yes, via the Assets panel Libraries toggle',
+            'options': [
+              'Yes, via the Assets panel Libraries toggle',
+              'No, only the owner can use it',
+              'Only with a paid subscription',
+              'Only after exporting it',
+            ],
+          },
+          {
+            'question': 'What does a local style save?',
+            'correct': 'Color, text, effect, or grid settings',
+            'options': [
+              'Color, text, effect, or grid settings',
+              'Prototype links',
+              'Component layouts',
+              'Animation timing',
+            ],
+          },
+          {
+            'question': 'What is a variable collection used for?',
+            'correct': 'To store multiple design token values for different modes',
+            'options': [
+              'To store multiple design token values for different modes',
+              'To save prototypes',
+              'To export assets',
+              'To create components',
+            ],
+          },
+        ],
       },
       {
         'title': 'Prototyping and Developer Handoff',
-        'body': '''Figma\'s built-in prototyping connects your frames with interactive flows so stakeholders can experience the product before a single line of code is written.
+        'body': '''Figma's built-in prototyping connects your frames with interactive flows so stakeholders can experience the product before a single line of code is written.
 
 Building a prototype:
 1. Switch to the Prototype tab in the right panel.
@@ -189,7 +733,89 @@ Figma generates code snippets automatically:
 • CSS for web (fill, border, font, shadow, flex layout).
 • iOS (Swift UIKit/SwiftUI values).
 • Android (XML dp values).
-Developers open Inspect mode (click Dev Mode toggle top-right) to copy values, view spacing, and download exported assets. Set export settings (PNG, SVG, PDF) on any layer in the right panel → Export section.'''
+Developers open Inspect mode (click Dev Mode toggle top-right) to copy values, view spacing, and download exported assets. Set export settings (PNG, SVG, PDF) on any layer in the right panel → Export section.''',
+        'questions': [
+          {
+            'question': 'How do you start a prototype connection?',
+            'correct': 'Switch to Prototype tab and drag from the blue + handle',
+            'options': [
+              'Switch to Prototype tab and drag from the blue + handle',
+              'Right-click a frame and select Prototype',
+              'Press Ctrl+P on a layer',
+              'Click the Prototype button in the toolbar',
+            ],
+          },
+          {
+            'question': 'What does Smart Animate do?',
+            'correct': 'Automatically tweens matching layer names between frames',
+            'options': [
+              'Automatically tweens matching layer names between frames',
+              'Creates random animations on all elements',
+              'Disables all animations in the prototype',
+              'Exports the prototype to video',
+            ],
+          },
+          {
+            'question': 'How do you view a prototype?',
+            'correct': 'Press Ctrl+Alt+Enter or click the Play button',
+            'options': [
+              'Press Ctrl+Alt+Enter or click the Play button',
+              'Right-click and select Play Prototype',
+              'Press F5 on the keyboard',
+              'Go to File → View Prototype',
+            ],
+          },
+          {
+            'question': 'What is needed to share a prototype with stakeholders?',
+            'correct': 'Only a share link; they don\'t need a Figma account',
+            'options': [
+              'Only a share link; they don\'t need a Figma account',
+              'They must have a Figma Pro account',
+              'Export the prototype as video first',
+              'Export as PDF and email it',
+            ],
+          },
+          {
+            'question': 'Which action opens an overlay in prototypes?',
+            'correct': 'Open overlay',
+            'options': ['Open overlay', 'Navigate to', 'Set variable', 'Back'],
+          },
+          {
+            'question': 'Which animation style is not listed?',
+            'correct': 'Fade',
+            'options': ['Fade', 'Dissolve', 'Smart Animate', 'Move In/Out'],
+          },
+          {
+            'question': 'What is Inspect mode used for?',
+            'correct': 'Copy values and download asset details',
+            'options': [
+              'Copy values and download asset details',
+              'Animate prototypes',
+              'Create page layouts',
+              'Publish libraries',
+            ],
+          },
+          {
+            'question': 'Which export formats can you use for assets?',
+            'correct': 'PNG, SVG, PDF',
+            'options': ['PNG, SVG, PDF', 'JPG, MP4, GIF', 'TXT, CSV, PPT', 'ZIP, TAR, RAR'],
+          },
+          {
+            'question': 'What platform code snippets does Figma generate?',
+            'correct': 'Web CSS, iOS Swift, and Android XML',
+            'options': [
+              'Web CSS, iOS Swift, and Android XML',
+              'Java, Python, and Ruby',
+              'C#, Kotlin, and Rust',
+              'SQL, GraphQL, and REST',
+            ],
+          },
+          {
+            'question': 'What keyboard shortcut opens the prototype play mode?',
+            'correct': 'Ctrl+Alt+Enter',
+            'options': ['Ctrl+Alt+Enter', 'Ctrl+P', 'F5', 'Ctrl+Shift+P'],
+          },
+        ],
       },
     ],
   },
@@ -212,21 +838,53 @@ React uses a syntax extension of JavaScript called JSX that allows you to write 
 
 For the most part, JSX is similar to the HTML that you have already learned. However there are a few key differences. Because JSX is a syntactic extension of JavaScript, you can write JavaScript directly within JSX by wrapping it in curly braces:
 
-  { \'this is treated as JavaScript code\' }
+  { 'this is treated as JavaScript code' }
 
 However, because JSX is not valid JavaScript, JSX code must be compiled into JavaScript. The transpiler Babel is a popular tool for this process.
 
 It is worth noting that under the hood the challenges are calling:
 
-  ReactDOM.render(JSX, document.getElementById(\'root\'))
+  ReactDOM.render(JSX, document.getElementById('root'))
 
-This function call places your JSX into React\'s own lightweight representation of the DOM. React then uses snapshots of its own DOM to optimize updating only specific parts of the actual DOM.
+This function call places your JSX into React's own lightweight representation of the DOM. React then uses snapshots of its own DOM to optimize updating only specific parts of the actual DOM.
 
 Your first JSX element:
 
   const JSX = <h1>Hello JSX!</h1>;
 
-Notice there are no quotes around the JSX. This is not a string — it is a JSX expression that React knows how to render.'''
+Notice there are no quotes around the JSX. This is not a string — it is a JSX expression that React knows how to render.''',
+        'questions': [
+          {
+            'question': 'What syntax does React use to write HTML inside JavaScript?',
+            'options': ['JSX', 'JSON', 'XML', 'HTML'],
+            'correct': 'JSX',
+          },
+          {
+            'question': 'Which function is used to render JSX into the DOM in classic React?',
+            'options': ['ReactDOM.render', 'renderJSX', 'React.render', 'DOM.render'],
+            'correct': 'ReactDOM.render',
+          },
+          {
+            'question': 'In JSX, what do curly braces { } allow you to do?',
+            'options': ['Embed JavaScript', 'Create CSS classes', 'Comment out code', 'Create HTML attributes'],
+            'correct': 'Embed JavaScript',
+          },
+          {
+            'question': 'What must JSX be compiled into before it runs in the browser?',
+            'options': ['JavaScript', 'HTML', 'CSS', 'XML'],
+            'correct': 'JavaScript',
+          },
+          {
+            'question': 'Which library is responsible for optimizing DOM updates in React?',
+            'options': ['React', 'Vue', 'Angular', 'jQuery'],
+            'correct': 'React',
+          },
+          {
+            'question': 'How is <h1>Hello JSX!</h1> treated in React?',
+            'options': ['A JSX expression', 'A string', 'A CSS rule', 'A comment'],
+            'correct': 'A JSX expression',
+          },
+        ],
       },
       {
         'title': 'Create a Complex JSX Element',
@@ -266,7 +924,39 @@ A modern alternative to adding a wrapping div is the React Fragment shorthand, w
       <h1>Hello</h1>
       <p>World</p>
     </>
-  );'''
+  );''',
+        'questions': [
+          {
+            'question': 'How many root elements must a JSX expression return?',
+            'options': ['One', 'Two', 'Zero', 'Three'],
+            'correct': 'One',
+          },
+          {
+            'question': 'What can wrap multiple JSX children without adding an extra DOM node?',
+            'options': ['React Fragment shorthand', 'A div', 'A span', 'A comment'],
+            'correct': 'React Fragment shorthand',
+          },
+          {
+            'question': 'Why is the invalid JSX example with sibling elements wrong?',
+            'options': ['It has no single parent wrapper', 'It uses too many tags', 'It mixes HTML and JS', 'It has no closing tags'],
+            'correct': 'It has no single parent wrapper',
+          },
+          {
+            'question': 'Which JSX construct can be used instead of a wrapping div?',
+            'options': ['<>...</>', '...args', '{}', '()'],
+            'correct': '<>...</>',
+          },
+          {
+            'question': 'Does JSX require a single parent wrapper for nested elements?',
+            'options': ['Yes', 'No', 'Only in class components', 'Only in React 18'],
+            'correct': 'Yes',
+          },
+          {
+            'question': 'What happens if you remove the wrapper div from nested JSX?',
+            'options': ['The JSX will not compile', 'The HTML will render differently', 'The component will still render', 'The code becomes CSS'],
+            'correct': 'The JSX will not compile',
+          },
+        ],
       },
       {
         'title': 'Add Comments in JSX',
@@ -282,21 +972,53 @@ To put comments inside JSX, you use the syntax {/* */} to wrap around the commen
     </div>
   );
 
-This is different from a regular JavaScript comment (//) because JSX is ultimately compiled to function calls. Plain JS comments inside JSX markup won\'t work — you must always use the curly brace syntax {/* ... */} when writing comments inside a JSX expression.
+This is different from a regular JavaScript comment (//) because JSX is ultimately compiled to function calls. Plain JS comments inside JSX markup won't work — you must always use the curly brace syntax {/* ... */} when writing comments inside a JSX expression.
 
 Why do JSX comments work differently?
-Under the hood, <h1>Hello</h1> compiles to React.createElement(\'h1\', null, \'Hello\'). Because JSX is really just function calls, any comment syntax must be inside a JavaScript expression (curly braces). The /* */ style works there because it is valid inside a JS expression, while // would comment out everything to the end of the line, breaking the JSX.
+Under the hood, <h1>Hello</h1> compiles to React.createElement('h1', null, 'Hello'). Because JSX is really just function calls, any comment syntax must be inside a JavaScript expression (curly braces). The /* */ style works there because it is valid inside a JS expression, while // would comment out everything to the end of the line, breaking the JSX.
 
 You can place the comment anywhere inside the JSX as long as it is wrapped in curly braces:
 
   <div {/* comment on opening tag line */}>
     {/* comment on its own line */}
     <p>Content</p>
-  </div>'''
+  </div>''',
+        'questions': [
+          {
+            'question': 'What syntax is used for comments inside JSX?',
+            'options': ['{/* ... */}', '// ...', '<!-- ... -->', '/* ... */'],
+            'correct': '{/* ... */}',
+          },
+          {
+            'question': 'Why can’t you use // comments inside JSX markup?',
+            'options': ['They would break the JSX expression', 'They are not valid JavaScript', 'They are only for HTML', 'They are only for CSS'],
+            'correct': 'They would break the JSX expression',
+          },
+          {
+            'question': 'JSX comments must be wrapped inside what?',
+            'options': ['Curly braces', 'Square brackets', 'Parentheses', 'Angle brackets'],
+            'correct': 'Curly braces',
+          },
+          {
+            'question': 'Is {/* comment */} valid inside JSX?',
+            'options': ['Yes', 'No', 'Only in React 18', 'Only for annotations'],
+            'correct': 'Yes',
+          },
+          {
+            'question': 'Can you place JSX comments on the opening tag line?',
+            'options': ['Yes', 'No', 'Only in fragments', 'Only with class components'],
+            'correct': 'Yes',
+          },
+          {
+            'question': 'Plain JavaScript comments inside JSX markup are:',
+            'options': ['Not valid', 'Recommended', 'Required', 'Ignored'],
+            'correct': 'Not valid',
+          },
+        ],
       },
       {
         'title': 'Render HTML Elements to the DOM',
-        'body': '''So far, you\'ve learned that JSX is a convenient tool to write readable HTML within JavaScript. With React, we can render this JSX directly to the HTML DOM using React\'s rendering API known as ReactDOM.
+        'body': '''So far, you've learned that JSX is a convenient tool to write readable HTML within JavaScript. With React, we can render this JSX directly to the HTML DOM using React's rendering API known as ReactDOM.
 
 ReactDOM offers a simple method to render React elements to the DOM:
 
@@ -315,23 +1037,55 @@ Full example:
     </div>
   );
 
-  ReactDOM.render(JSX, document.getElementById(\'root\'));
+  ReactDOM.render(JSX, document.getElementById('root'));
 
 This is the fundamental pattern behind every React application — describe what the UI looks like with JSX, then hand it to ReactDOM to take care of the actual DOM updates.
 
 React 18 and the new root API:
 In React 18, the preferred method changed slightly:
 
-  import { createRoot } from \'react-dom/client\';
+  import { createRoot } from 'react-dom/client';
 
-  const root = createRoot(document.getElementById(\'root\'));
+  const root = createRoot(document.getElementById('root'));
   root.render(<App />);
 
-The new API enables concurrent features like transitions and Suspense. Most modern React projects use this pattern.'''
+The new API enables concurrent features like transitions and Suspense. Most modern React projects use this pattern.''',
+        'questions': [
+          {
+            'question': 'What is the classic React API used to render elements to the DOM?',
+            'options': ['ReactDOM.render', 'React.renderToString', 'createRoot', 'renderDOM'],
+            'correct': 'ReactDOM.render',
+          },
+          {
+            'question': 'What is the second argument of ReactDOM.render?',
+            'options': ['A DOM node', 'A component function', 'A JavaScript object', 'A string selector'],
+            'correct': 'A DOM node',
+          },
+          {
+            'question': 'Which function is used in React 18 to create the render root?',
+            'options': ['createRoot', 'ReactDOM.render', 'renderRoot', 'createApp'],
+            'correct': 'createRoot',
+          },
+          {
+            'question': 'True or false: ReactDOM.render should be called after JSX elements are declared.',
+            'options': ['True', 'False', 'Only in class components', 'Only in function components'],
+            'correct': 'True',
+          },
+          {
+            'question': 'What does ReactDOM do with the JSX you give it?',
+            'options': ['Updates the actual DOM', 'Compiles CSS', 'Transforms HTML to JSON', 'Runs a server'],
+            'correct': 'Updates the actual DOM',
+          },
+          {
+            'question': 'What feature does React 18’s new root API enable?',
+            'options': ['Concurrent features', 'Server-side rendering', 'Static HTML output', 'CSS modules'],
+            'correct': 'Concurrent features',
+          },
+        ],
       },
       {
         'title': 'Define an HTML Class in JSX',
-        'body': '''Now that you\'re getting comfortable writing JSX, you may be wondering how it differs from HTML.
+        'body': '''Now that you're getting comfortable writing JSX, you may be wondering how it differs from HTML.
 
 So far, it may seem that HTML and JSX are exactly the same. One key difference is in the word class. Whereas HTML uses class to define CSS classes, JSX uses className, because class is a reserved keyword in JavaScript.
 
@@ -363,7 +1117,39 @@ Any element can be self-closing in JSX. For elements that are traditionally self
 
 For normally-open elements, you can self-close if there are no children:
 
-  <div className="spacer" />'''
+  <div className="spacer" />''',
+        'questions': [
+          {
+            'question': 'What JSX attribute is used instead of the HTML class attribute?',
+            'options': ['className', 'class', 'htmlClass', 'cssClass'],
+            'correct': 'className',
+          },
+          {
+            'question': 'In JSX, which attribute corresponds to HTML’s for?',
+            'options': ['htmlFor', 'for', 'labelFor', 'formFor'],
+            'correct': 'htmlFor',
+          },
+          {
+            'question': 'How should JSX attributes be written?',
+            'options': ['camelCase', 'kebab-case', 'snake_case', 'PascalCase'],
+            'correct': 'camelCase',
+          },
+          {
+            'question': 'Do self-closing tags require a trailing slash in JSX?',
+            'options': ['Yes', 'No', 'Only for div tags', 'Only for functional components'],
+            'correct': 'Yes',
+          },
+          {
+            'question': 'Which of these is a valid self-closing JSX element?',
+            'options': ['<input type="text" />', '<input type="text">', '<input />', '<input></input>'],
+            'correct': '<input type="text" />',
+          },
+          {
+            'question': 'What does JSX use instead of HTML class names?',
+            'options': ['className', 'id', 'style', 'type'],
+            'correct': 'className',
+          },
+        ],
       },
       {
         'title': 'Create a Stateless Functional Component',
@@ -397,9 +1183,41 @@ With implicit return (single expression):
 
 Using the component in JSX:
 
-  ReactDOM.render(<MyComponent />, document.getElementById(\'root\'));
+  ReactDOM.render(<MyComponent />, document.getElementById('root'));
 
-Functional components are the recommended way to write React code today. Since the introduction of Hooks in React 16.8, functional components can do everything class components can.'''
+Functional components are the recommended way to write React code today. Since the introduction of Hooks in React 16.8, functional components can do everything class components can.''',
+        'questions': [
+          {
+            'question': 'What must a React functional component name start with?',
+            'options': ['A capital letter', 'A lowercase letter', 'A number', 'An underscore'],
+            'correct': 'A capital letter',
+          },
+          {
+            'question': 'What does a stateless functional component return?',
+            'options': ['JSX or null', 'A class instance', 'A string', 'A number'],
+            'correct': 'JSX or null',
+          },
+          {
+            'question': 'Which component style is the modern recommended way in React?',
+            'options': ['Arrow function components', 'Class components', 'Object components', 'String components'],
+            'correct': 'Arrow function components',
+          },
+          {
+            'question': 'Can functional components do everything class components can with Hooks?',
+            'options': ['Yes', 'No', 'Only in React 15', 'Only with Redux'],
+            'correct': 'Yes',
+          },
+          {
+            'question': 'How do you render a functional component in JSX?',
+            'options': ['<MyComponent />', '<MyComponent>', 'MyComponent()', 'render(MyComponent)'],
+            'correct': '<MyComponent />',
+          },
+          {
+            'question': 'A stateless functional component does not manage what?',
+            'options': ['Internal state', 'Props', 'Children', 'UI layout'],
+            'correct': 'Internal state',
+          },
+        ],
       },
       {
         'title': 'Props — Passing Data to Components',
@@ -424,19 +1242,19 @@ Or with destructuring (cleaner):
 Default props — supply fallback values when a prop is not provided:
 
   Welcome.defaultProps = {
-    name: \'Stranger\',
+    name: 'Stranger',
     age: 0,
   };
 
 Or inline with destructuring defaults:
 
-  const Welcome = ({ name = \'Stranger\', age = 0 }) => (
+  const Welcome = ({ name = 'Stranger', age = 0 }) => (
     <h1>Hello, {name}! You are {age} years old.</h1>
   );
 
 PropTypes — runtime type checking (development only):
 
-  import PropTypes from \'prop-types\';
+  import PropTypes from 'prop-types';
 
   Welcome.propTypes = {
     name: PropTypes.string.isRequired,
@@ -451,7 +1269,39 @@ Any content nested between opening and closing component tags is available as pr
   <Card>
     <h2>Title</h2>
     <p>Body text here</p>
-  </Card>'''
+  </Card>''',
+        'questions': [
+          {
+            'question': 'What is the name of the object used to pass data into a React component?',
+            'options': ['props', 'state', 'context', 'store'],
+            'correct': 'props',
+          },
+          {
+            'question': 'How do you access passed props in a functional component?',
+            'options': ['props.name', 'state.name', 'this.name', 'data.name'],
+            'correct': 'props.name',
+          },
+          {
+            'question': 'What special prop holds nested child content?',
+            'options': ['children', 'innerHTML', 'content', 'slot'],
+            'correct': 'children',
+          },
+          {
+            'question': 'Which library helps with runtime prop type checking?',
+            'options': ['prop-types', 'react-types', 'validate-props', 'type-check'],
+            'correct': 'prop-types',
+          },
+          {
+            'question': 'How do you provide a default prop value with destructuring?',
+            'options': ['{ name = "Stranger" }', '{ name: "Stranger" }', '{ name? }', '{ defaultName }'],
+            'correct': '{ name = "Stranger" }',
+          },
+          {
+            'question': 'What syntax is used to render a component with props?',
+            'options': ['<Welcome name="Sara" age={25} />', '<Welcome props="Sara" />', 'Welcome(name="Sara")', 'render(<Welcome>)'],
+            'correct': '<Welcome name="Sara" age={25} />',
+          },
+        ],
       },
       {
         'title': 'State and the useState Hook',
@@ -459,7 +1309,7 @@ Any content nested between opening and closing component tags is available as pr
 
 Basic syntax:
 
-  import { useState } from \'react\';
+  import { useState } from 'react';
 
   const [value, setValue] = useState(initialValue);
 
@@ -469,7 +1319,7 @@ Basic syntax:
 
 Counter example:
 
-  import { useState } from \'react\';
+  import { useState } from 'react';
 
   function Counter() {
     const [count, setCount] = useState(0);
@@ -491,14 +1341,46 @@ This form is safer inside event handlers and async callbacks because it always h
 
 State with objects:
 
-  const [user, setUser] = useState({ name: \'\', email: \'\' });
+  const [user, setUser] = useState({ name: '', email: '' });
 
   // Always spread the old state — never mutate directly
-  setUser(prev => ({ ...prev, name: \'Ken\' }));
+  setUser(prev => ({ ...prev, name: 'Ken' }));
 
 Rules of Hooks:
 1. Only call Hooks at the top level of a component (not inside loops, conditions, or nested functions).
-2. Only call Hooks from React function components (or custom Hooks).'''
+2. Only call Hooks from React function components (or custom Hooks).''',
+        'questions': [
+          {
+            'question': 'Which Hook adds state to a functional component?',
+            'options': ['useState', 'useEffect', 'useContext', 'useReducer'],
+            'correct': 'useState',
+          },
+          {
+            'question': 'What does useState return?',
+            'options': ['An array with the current value and setter function', 'A string and number', 'A component and props', 'A boolean value'],
+            'correct': 'An array with the current value and setter function',
+          },
+          {
+            'question': 'Which form should you use when the new state depends on the previous state?',
+            'options': ['Functional update form', 'Direct assignment', 'Object mutation', 'Array mutation'],
+            'correct': 'Functional update form',
+          },
+          {
+            'question': 'What should you do when updating state objects in React?',
+            'options': ['Spread the previous state', 'Mutate the object directly', 'Reassign the same object', 'Use global variables'],
+            'correct': 'Spread the previous state',
+          },
+          {
+            'question': 'What happens when you call the setter returned by useState?',
+            'options': ['The component re-renders', 'The entire page reloads', 'Nothing', 'The state becomes readonly'],
+            'correct': 'The component re-renders',
+          },
+          {
+            'question': 'Where must Hooks be called inside a component?',
+            'options': ['At the top level', 'Inside loops', 'Inside conditions', 'Inside nested functions'],
+            'correct': 'At the top level',
+          },
+        ],
       },
     ],
   },
@@ -552,7 +1434,7 @@ Variable naming rules:
 
 Primitive types:
 1. Number — integers and decimals: 42, 3.14, -7, Infinity, NaN
-2. String — text wrapped in quotes: "hello", \'world\', \`template\`
+2. String — text wrapped in quotes: "hello", 'world', `template`
 3. Boolean — true or false
 4. Undefined — a variable declared but not yet assigned a value
 5. Null — intentionally empty value (typeof null === "object" is a known bug)
@@ -581,7 +1463,39 @@ Type coercion — JavaScript automatically converts types in operations:
 
 Always use === (strict equality) instead of == to avoid unexpected coercion:
   0 == false   // true  (coercion)
-  0 === false  // false (no coercion)'''
+  0 === false  // false (no coercion)''',
+        'questions': [
+          {
+            'question': 'What does typeof null return in JavaScript?',
+            'options': ['"object"', '"null"', '"undefined"', '"number"'],
+            'correct': '"object"',
+          },
+          {
+            'question': 'Which type is used for unique identifiers in ES6?',
+            'options': ['Symbol', 'String', 'BigInt', 'Object'],
+            'correct': 'Symbol',
+          },
+          {
+            'question': 'Which JavaScript type is used for arrays?',
+            'options': ['Object', 'Array', 'List', 'Collection'],
+            'correct': 'Object',
+          },
+          {
+            'question': 'What is the strict equality operator in JavaScript?',
+            'options': ['===', '==', '!=', '!=='],
+            'correct': '===',
+          },
+          {
+            'question': 'What is the result of "5" + 3?',
+            'options': ['"53"', '8', '"8"', 'NaN'],
+            'correct': '"53"',
+          },
+          {
+            'question': 'Which of these is a primitive type?',
+            'options': ['Boolean', 'Array', 'Function', 'Date'],
+            'correct': 'Boolean',
+          },
+        ],
       },
       {
         'title': 'Functions',
@@ -621,7 +1535,39 @@ Rest parameters — collect remaining arguments into an array:
   sum(1, 2, 3, 4); // 10
 
 Return values:
-A function without a return statement returns undefined. Use return to pass data back to the caller.'''
+A function without a return statement returns undefined. Use return to pass data back to the caller.''',
+        'questions': [
+          {
+            'question': 'Which function syntax is hoisted in JavaScript?',
+            'options': ['Function declaration', 'Function expression', 'Arrow function', 'Method shorthand'],
+            'correct': 'Function declaration',
+          },
+          {
+            'question': 'Which function syntax does not have its own this?',
+            'options': ['Arrow function', 'Function declaration', 'Function expression', 'Generator function'],
+            'correct': 'Arrow function',
+          },
+          {
+            'question': 'How do you define a default parameter in a function?',
+            'options': ['function power(base, exponent = 2)', 'function power(base, exponent)', 'function power(base, exponent?:2)', 'function power(base=2, exponent)'],
+            'correct': 'function power(base, exponent = 2)',
+          },
+          {
+            'question': 'What syntax collects remaining function arguments into an array?',
+            'options': ['...numbers', 'numbers...', '*numbers', 'args[]'],
+            'correct': '...numbers',
+          },
+          {
+            'question': 'What does a function return if no return is specified?',
+            'options': ['undefined', 'null', '0', 'false'],
+            'correct': 'undefined',
+          },
+          {
+            'question': 'Can a function expression be called before it is defined?',
+            'options': ['No', 'Yes', 'Only in strict mode', 'Only with let'],
+            'correct': 'No',
+          },
+        ],
       },
       {
         'title': 'Arrays',
@@ -659,7 +1605,39 @@ Iteration methods:
   const upper = fruits.map(f => f.toUpperCase());
   const long  = fruits.filter(f => f.length > 5);
   const found = fruits.find(f => f.startsWith("b")); // "banana"
-  const total = [1,2,3].reduce((acc, n) => acc + n, 0); // 6'''
+  const total = [1,2,3].reduce((acc, n) => acc + n, 0); // 6''',
+        'questions': [
+          {
+            'question': 'What is the index of the first element in a JavaScript array?',
+            'options': ['0', '1', '-1', 'None of the above'],
+            'correct': '0',
+          },
+          {
+            'question': 'Which method removes the last item from an array?',
+            'options': ['pop', 'push', 'shift', 'unshift'],
+            'correct': 'pop',
+          },
+          {
+            'question': 'Which method returns a new array without modifying the original?',
+            'options': ['slice', 'splice', 'push', 'pop'],
+            'correct': 'slice',
+          },
+          {
+            'question': 'Which method returns the first element matching a condition?',
+            'options': ['find', 'filter', 'map', 'forEach'],
+            'correct': 'find',
+          },
+          {
+            'question': 'Which method creates a new array by transforming each item?',
+            'options': ['map', 'forEach', 'filter', 'reduce'],
+            'correct': 'map',
+          },
+          {
+            'question': 'What does fruits[fruits.length - 1] return?',
+            'options': ['The last element', 'The first element', 'The array length', 'undefined'],
+            'correct': 'The last element',
+          },
+        ],
       },
       {
         'title': 'Objects',
@@ -706,7 +1684,39 @@ Spread operator — copy or merge objects:
 Object.keys / values / entries:
   Object.keys(user)    // ["name", "age", ...]
   Object.values(user)  // ["Ken", 25, ...]
-  Object.entries(user) // [["name","Ken"], ["age",25], ...]'''
+  Object.entries(user) // [["name","Ken"], ["age",25], ...]''',
+        'questions': [
+          {
+            'question': 'How do you delete a property from a JavaScript object?',
+            'options': ['delete user.isAdmin', 'user.remove(isAdmin)', 'delete user[isAdmin]', 'user.isAdmin = null'],
+            'correct': 'delete user.isAdmin',
+          },
+          {
+            'question': 'Which syntax accesses a dynamic property name?',
+            'options': ['user["age"]', 'user.age', 'user->age', 'user.age()'],
+            'correct': 'user["age"]',
+          },
+          {
+            'question': 'What does the spread operator do for objects?',
+            'options': ['Copy or merge object properties', 'Delete properties', 'Create functions', 'Check types'],
+            'correct': 'Copy or merge object properties',
+          },
+          {
+            'question': 'Are arrays considered objects in JavaScript?',
+            'options': ['Yes', 'No', 'Only in ES6', 'Only in strict mode'],
+            'correct': 'Yes',
+          },
+          {
+            'question': 'Which method returns an array of property names?',
+            'options': ['Object.keys', 'Object.values', 'Object.entries', 'Object.getOwnPropertyNames'],
+            'correct': 'Object.keys',
+          },
+          {
+            'question': 'What is destructuring used for?',
+            'options': ['Extracting properties into variables', 'Creating objects', 'Mutating objects', 'Sorting arrays'],
+            'correct': 'Extracting properties into variables',
+          },
+        ],
       },
       {
         'title': 'Scope and Closures',
@@ -756,7 +1766,39 @@ Common closure gotcha:
   // Fix: use let (creates a new binding per iteration)
   for (let i = 0; i < 3; i++) {
     setTimeout(() => console.log(i), 100); // prints 0, 1, 2
-  }'''
+  }''',
+        'questions': [
+          {
+            'question': 'Which keyword is block-scoped in JavaScript?',
+            'options': ['let', 'var', 'function', 'const'],
+            'correct': 'let',
+          },
+          {
+            'question': 'A closure is formed when an inner function retains access to variables from where?',
+            'options': ['Its outer function', 'The global scope', 'A different module', 'Another object'],
+            'correct': 'Its outer function',
+          },
+          {
+            'question': 'What is the common fix for the closure loop gotcha with var?',
+            'options': ['Use let instead of var', 'Use const instead of var', 'Use function expressions', 'Use arrow functions'],
+            'correct': 'Use let instead of var',
+          },
+          {
+            'question': 'Which scope does var use?',
+            'options': ['Function scope', 'Block scope', 'Global scope only', 'Module scope'],
+            'correct': 'Function scope',
+          },
+          {
+            'question': 'Can variables declared with let be accessed outside their block?',
+            'options': ['No', 'Yes', 'Only in strict mode', 'Only in functions'],
+            'correct': 'No',
+          },
+          {
+            'question': 'What happens if a variable is not found in the current scope?',
+            'options': ['The scope chain is searched in outer scopes', 'An error is thrown immediately', 'The variable is set to null', 'The code stops executing'],
+            'correct': 'The scope chain is searched in outer scopes',
+          },
+        ],
       },
       {
         'title': 'Promises and Async/Await',
@@ -807,7 +1849,39 @@ Running multiple Promises in parallel:
   const [user, posts] = await Promise.all([
     fetch("/api/user").then(r => r.json()),
     fetch("/api/posts").then(r => r.json()),
-  ]);'''
+  ]);''',
+        'questions': [
+          {
+            'question': 'Which state is not one of a Promise’s possible states?',
+            'options': ['Active', 'Pending', 'Fulfilled', 'Rejected'],
+            'correct': 'Active',
+          },
+          {
+            'question': 'Which Promise method handles errors in a chain?',
+            'options': ['catch', 'then', 'finally', 'resolve'],
+            'correct': 'catch',
+          },
+          {
+            'question': 'What do async functions always return?',
+            'options': ['A Promise', 'A value', 'undefined', 'A callback'],
+            'correct': 'A Promise',
+          },
+          {
+            'question': 'Which keyword pauses execution until a Promise settles?',
+            'options': ['await', 'async', 'then', 'yield'],
+            'correct': 'await',
+          },
+          {
+            'question': 'What helper runs multiple Promises in parallel?',
+            'options': ['Promise.all', 'Promise.race', 'Promise.resolve', 'Promise.any'],
+            'correct': 'Promise.all',
+          },
+          {
+            'question': 'Async/Await is syntactic sugar over what?',
+            'options': ['Promises', 'Callbacks', 'Generators', 'Streams'],
+            'correct': 'Promises',
+          },
+        ],
       },
       {
         'title': 'ES6+ Modern Features',
@@ -816,7 +1890,7 @@ Running multiple Promises in parallel:
 Template literals — embed expressions inside strings using backticks:
   const name = "Ken";
   const msg = "Hello, " + name + "!";  // old
-  const msg = \`Hello, \${name}!\`;       // new
+  const msg = `Hello, \${name}!`;       // new
 
 Destructuring — unpack arrays and objects:
   const [a, b] = [1, 2];
@@ -851,8 +1925,40 @@ Class syntax:
   }
   class Dog extends Animal {
     speak() { return this.name + " barks"; }
-  }'''
-      },
+  }''',
+        'questions': [
+          {
+            'question': 'Which syntax allows embedding values inside strings?',
+            'options': ['Template literals', 'String concatenation', 'String interpolation', 'Tagged templates'],
+            'correct': 'Template literals',
+          },
+          {
+            'question': 'What operator safely accesses nested properties?',
+            'options': ['?.', '??', '||', '&&'],
+            'correct': '?.',
+          },
+          {
+            'question': 'What does ?? do in JavaScript?',
+            'options': ['Returns the right value if the left is null or undefined', 'Returns the first truthy value', 'Returns the first falsy value', 'Checks equality'],
+            'correct': 'Returns the right value if the left is null or undefined',
+          },
+          {
+            'question': 'Which operator copies array or object values?',
+            'options': ['...', '++', '--', '&&'],
+            'correct': '...',
+          },
+          {
+            'question': 'What keyword is used to import from a module?',
+            'options': ['import', 'export', 'require', 'include'],
+            'correct': 'import',
+          },
+          {
+            'question': 'Which syntax defines a class that extends another class?',
+            'options': ['class Dog extends Animal', 'class Dog Animal', 'class Dog implements Animal', 'class Dog inherits Animal'],
+            'correct': 'class Dog extends Animal',
+          },
+        ],
+      }
     ],
   },
   // ── TYPESCRIPT ───────────────────────────────────────────────────────────
@@ -898,11 +2004,43 @@ Basic type annotations:
 
 TypeScript infers types automatically:
   let count = 0; // TypeScript infers: number
-  count = "ten"; // Error: Type string is not assignable to type number'''
+  count = "ten"; // Error: Type string is not assignable to type number''',
+        'questions': [
+          {
+            'question': 'What does TypeScript add to JavaScript?',
+            'options': ['Optional static types', 'Native DOM APIs', 'CSS styling', 'XML parsing'],
+            'correct': 'Optional static types',
+          },
+          {
+            'question': 'Which command generates tsconfig.json?',
+            'options': ['tsc --init', 'npm init', 'ts-node --init', 'npm install'],
+            'correct': 'tsc --init',
+          },
+          {
+            'question': 'What does TypeScript catch before code runs?',
+            'options': ['Compile-time errors', 'Runtime errors', 'Syntax errors only', 'Network errors'],
+            'correct': 'Compile-time errors',
+          },
+          {
+            'question': 'True or false: every valid .js file is valid .ts.',
+            'options': ['True', 'False', 'Only with Babel', 'Only in strict mode'],
+            'correct': 'True',
+          },
+          {
+            'question': 'What keyword is used for a string type annotation?',
+            'options': ['string', 'String', 'str', 'text'],
+            'correct': 'string',
+          },
+          {
+            'question': 'What does TypeScript infer for let count = 0?',
+            'options': ['number', 'string', 'any', 'boolean'],
+            'correct': 'number',
+          },
+        ],
       },
       {
         'title': 'Interfaces',
-        'body': '''An interface defines the shape (structure) of an object. It is TypeScript\'s primary way to describe what properties an object must have.
+        'body': '''An interface defines the shape (structure) of an object. It is TypeScript's primary way to describe what properties an object must have.
 
 Defining an interface:
   interface User {
@@ -947,7 +2085,39 @@ Extending interfaces:
   interface Admin extends User {
     role: "superadmin" | "moderator";
     permissions: string[];
-  }'''
+  }''',
+        'questions': [
+          {
+            'question': 'What does a TypeScript interface describe?',
+            'options': ['The shape of an object', 'The runtime value of a variable', 'A CSS class', 'A function body'],
+            'correct': 'The shape of an object',
+          },
+          {
+            'question': 'Which keyword marks a property as optional in an interface?',
+            'options': ['?', 'optional', 'maybe', 'undefined'],
+            'correct': '?',
+          },
+          {
+            'question': 'What does readonly mean for a property?',
+            'options': ['It cannot be changed after assignment', 'It is always optional', 'It is private', 'It is exported'],
+            'correct': 'It cannot be changed after assignment',
+          },
+          {
+            'question': 'What is declaration merging?',
+            'options': ['Multiple interface declarations combine into one', 'Interfaces are inherited automatically', 'Types are converted to interfaces', 'Interfaces are deleted'],
+            'correct': 'Multiple interface declarations combine into one',
+          },
+          {
+            'question': 'How do you declare an interface for a function type?',
+            'options': ['interface Formatter { (input: string): string; }', 'interface Formatter = (string) => string;', 'type Formatter = function(string): string;', 'function Formatter(input: string): string;'],
+            'correct': 'interface Formatter { (input: string): string; }',
+          },
+          {
+            'question': 'Which syntax defines an interface property with a dynamic key?',
+            'options': ['[key: string]: string', '{ key: string }', 'key: string[]', 'key: any'],
+            'correct': '[key: string]: string',
+          },
+        ],
       },
       {
         'title': 'Type Aliases and Union Types',
@@ -989,7 +2159,39 @@ Literal types — restrict a value to an exact set:
 
 Tuple types — fixed-length arrays with specific types per index:
   type Pair = [string, number];
-  const entry: Pair = ["score", 100];'''
+  const entry: Pair = ["score", 100];''',
+        'questions': [
+          {
+            'question': 'What keyword defines a type alias in TypeScript?',
+            'options': ['type', 'interface', 'alias', 'typedef'],
+            'correct': 'type',
+          },
+          {
+            'question': 'What symbol combines types in a union?',
+            'options': ['|', '&', ',', '+'],
+            'correct': '|',
+          },
+          {
+            'question': 'What does an intersection type require?',
+            'options': ['All properties from both types', 'Only one of the types', 'No properties', 'A string type'],
+            'correct': 'All properties from both types',
+          },
+          {
+            'question': 'Which type is a tuple?',
+            'options': ['[string, number]', '{ string, number }', 'Array<string>', 'map<string, number>'],
+            'correct': '[string, number]',
+          },
+          {
+            'question': 'What kind of type restricts values to exact strings?',
+            'options': ['Literal type', 'Union type', 'Tuple type', 'Interface type'],
+            'correct': 'Literal type',
+          },
+          {
+            'question': 'Can type aliases describe functions?',
+            'options': ['Yes', 'No', 'Only with interface', 'Only with class'],
+            'correct': 'Yes',
+          },
+        ],
       },
       {
         'title': 'Generics',
@@ -1039,7 +2241,39 @@ Generic class:
   const numStack = new Stack<number>();
   numStack.push(1);
   numStack.push(2);
-  numStack.pop(); // 2'''
+  numStack.pop(); // 2''',
+        'questions': [
+          {
+            'question': 'What syntax declares a generic type parameter?',
+            'options': ['<T>', '{T}', '(T)', '[T]'],
+            'correct': '<T>',
+          },
+          {
+            'question': 'What does the generic function identity<T>(arg: T): T return?',
+            'options': ['The same value passed in', 'A string', 'A boolean', 'An error'],
+            'correct': 'The same value passed in',
+          },
+          {
+            'question': 'How do you constrain a generic type to objects with a length property?',
+            'options': ['T extends { length: number }', 'T extends length', 'T = { length: number }', 'T has length'],
+            'correct': 'T extends { length: number }',
+          },
+          {
+            'question': 'What is a generic interface example in the lesson?',
+            'options': ['ApiResponse<T>', 'Response<T>', 'Interface<T>', 'Generic<T>'],
+            'correct': 'ApiResponse<T>',
+          },
+          {
+            'question': 'What does class Stack<T> store?',
+            'options': ['Items of type T', 'Strings only', 'Numbers only', 'Any type without safety'],
+            'correct': 'Items of type T',
+          },
+          {
+            'question': 'Can TypeScript infer the generic type from a call like identity("inferred")?',
+            'options': ['Yes', 'No', 'Only with explicit type parameters', 'Only for numbers'],
+            'correct': 'Yes',
+          },
+        ],
       },
       {
         'title': 'Type Guards and Narrowing',
@@ -1093,7 +2327,39 @@ Discriminated unions — a shared literal property narrows the type:
   }
 
 Non-null assertion (!) — tell TypeScript a value is not null/undefined:
-  const el = document.getElementById("app")!;'''
+  const el = document.getElementById("app")!;''',
+        'questions': [
+          {
+            'question': 'What is type narrowing?',
+            'options': ['Refining a broad type to a more specific type', 'Changing a variable type at runtime', 'Using any type', 'Disabling type checks'],
+            'correct': 'Refining a broad type to a more specific type',
+          },
+          {
+            'question': 'Which guard checks primitive types?',
+            'options': ['typeof', 'instanceof', 'in', 'as'],
+            'correct': 'typeof',
+          },
+          {
+            'question': 'What does "in" operator check in TypeScript narrowing?',
+            'options': ['If a property exists in an object', 'If a value is in an array', 'If a type exists', 'If a class is loaded'],
+            'correct': 'If a property exists in an object',
+          },
+          {
+            'question': 'What does a custom type guard return?',
+            'options': ['animal is Cat', 'true', 'boolean', 'Cat'],
+            'correct': 'animal is Cat',
+          },
+          {
+            'question': 'What pattern is used for discriminated unions?',
+            'options': ['A shared literal property like kind', 'A union of numbers only', 'A class instance only', 'A generic function'],
+            'correct': 'A shared literal property like kind',
+          },
+          {
+            'question': 'What does the non-null assertion operator (!) tell TypeScript?',
+            'options': ['The value is not null or undefined', 'The value is readonly', 'The value is optional', 'The value is any'],
+            'correct': 'The value is not null or undefined',
+          },
+        ],
       },
       {
         'title': 'Classes in TypeScript',
@@ -1150,7 +2416,39 @@ Abstract classes — cannot be instantiated, must be extended:
   class Circle extends Shape {
     constructor(private radius: number) { super(); }
     area() { return Math.PI * this.radius ** 2; }
-  }'''
+  }''',
+        'questions': [
+          {
+            'question': 'Which access modifier is accessible only within the class?',
+            'options': ['private', 'public', 'protected', 'readonly'],
+            'correct': 'private',
+          },
+          {
+            'question': 'What does readonly mean in a class property?',
+            'options': ['It can only be assigned in the constructor', 'It can be changed anywhere', 'It is private', 'It is optional'],
+            'correct': 'It can only be assigned in the constructor',
+          },
+          {
+            'question': 'How do you declare a shorthand constructor parameter?',
+            'options': ['constructor(public x: number, public y: number) {}', 'constructor(x: number, y: number) {}', 'constructor({x,y}) {}', 'constructor(x: number, y: number): void {}'],
+            'correct': 'constructor(public x: number, public y: number) {}',
+          },
+          {
+            'question': 'What must a class do to implement an interface?',
+            'options': ['Provide the interface methods and properties', 'Use extends instead of implements', 'Declare the interface in the class body', 'Use type alias'],
+            'correct': 'Provide the interface methods and properties',
+          },
+          {
+            'question': 'What is true about an abstract class?',
+            'options': ['It cannot be instantiated directly', 'It can be instantiated directly', 'It must have no methods', 'It cannot extend another class'],
+            'correct': 'It cannot be instantiated directly',
+          },
+          {
+            'question': 'Which class keyword enables inheritance of implementation?',
+            'options': ['extends', 'implements', 'interface', 'alias'],
+            'correct': 'extends',
+          },
+        ],
       },
       {
         'title': 'Utility Types',
@@ -1193,7 +2491,39 @@ ReturnType<T> — extract the return type of a function:
   // { id: number; name: string }
 
 Parameters<T> — extract the parameter types of a function as a tuple:
-  type Params = Parameters<typeof getUser>; // []'''
+  type Params = Parameters<typeof getUser>; // []''',
+        'questions': [
+          {
+            'question': 'What does Partial<T> do?',
+            'options': ['Makes all properties optional', 'Makes all properties readonly', 'Removes a property', 'Adds a property'],
+            'correct': 'Makes all properties optional',
+          },
+          {
+            'question': 'Which utility type makes properties required again?',
+            'options': ['Required<T>', 'Readonly<T>', 'Pick<T, K>', 'Omit<T, K>'],
+            'correct': 'Required<T>',
+          },
+          {
+            'question': 'What does Record<Keys, Type> create?',
+            'options': ['An object type with specific keys and value type', 'A tuple type', 'A function type', 'A union type'],
+            'correct': 'An object type with specific keys and value type',
+          },
+          {
+            'question': 'What does Exclude<string | number | boolean, boolean> produce?',
+            'options': ['string | number', 'boolean', 'any', 'never'],
+            'correct': 'string | number',
+          },
+          {
+            'question': 'What type does ReturnType<typeof getUser> extract?',
+            'options': ['The function return type', 'The first parameter type', 'The function name', 'The source code'],
+            'correct': 'The function return type',
+          },
+          {
+            'question': 'What does Parameters<typeof getUser> return?',
+            'options': ['A tuple of the function parameters', 'The return type', 'The function body', 'The function name'],
+            'correct': 'A tuple of the function parameters',
+          },
+        ],
       },
       {
         'title': 'tsconfig and Project Setup',
@@ -1239,8 +2569,40 @@ Running in watch mode (recompile on save):
   tsc --watch
 
 With ts-node for scripts:
-  npx ts-node --esm src/index.ts'''
-      },
+  npx ts-node --esm src/index.ts''',
+        'questions': [
+          {
+            'question': 'Which command generates tsconfig.json?',
+            'options': ['tsc --init', 'npm init', 'ts-node --init', 'npm install'],
+            'correct': 'tsc --init',
+          },
+          {
+            'question': 'Which option controls the compiled JavaScript version?',
+            'options': ['target', 'module', 'strict', 'include'],
+            'correct': 'target',
+          },
+          {
+            'question': 'What does strictNullChecks do?',
+            'options': ['Treat null and undefined as distinct types', 'Allow any type automatically', 'Disable type checking', 'Compile only null values'],
+            'correct': 'Treat null and undefined as distinct types',
+          },
+          {
+            'question': 'What does noImplicitAny prevent?',
+            'options': ['Implicit any types when inference fails', 'Public properties only', 'Strict mode errors', 'Using unknown type'],
+            'correct': 'Implicit any types when inference fails',
+          },
+          {
+            'question': 'What is rootDir used for?',
+            'options': ['Organize compiled source files location', 'Compile tests only', 'Ignore node_modules', 'Set project name'],
+            'correct': 'Organize compiled source files location',
+          },
+          {
+            'question': 'How do you run TypeScript in watch mode?',
+            'options': ['tsc --watch', 'npm start', 'ts-node watch', 'tsc --watch mode'],
+            'correct': 'tsc --watch',
+          },
+        ],
+      }
     ],
   },
 ];

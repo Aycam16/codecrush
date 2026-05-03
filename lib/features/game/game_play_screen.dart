@@ -3,8 +3,10 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../../app/audio/game_audio_manager.dart';
 import '../../app/database/database_helper.dart';
 import '../../app/database/player_progress.dart';
+import '../../app/settings/app_settings.dart';
 import '../../app/theme/app_colors.dart';
 
 class GamePlayScreen extends StatefulWidget {
@@ -19,6 +21,8 @@ class _GamePlayScreenState extends State<GamePlayScreen> {
 
   final _controller = TextEditingController();
   final _focusNode = FocusNode();
+  bool _audioStarted = false;
+  AppSettings? _settings;
   final _sentences = <String>[
     'the quick brown fox jumps over the lazy dog',
     'practice makes progress every single day',
@@ -85,6 +89,26 @@ class _GamePlayScreenState extends State<GamePlayScreen> {
   String _enteredText = '';
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (!_audioStarted) {
+      _audioStarted = true;
+      _settings = AppSettingsScope.of(context);
+      _settings?.addListener(_onSettingsChanged);
+      GameAudioManager.instance.play(_settings?.volume ?? 0);
+    }
+  }
+
+  void _onSettingsChanged() {
+    if (_settings == null) return;
+    if (_settings!.musicEnabled && _settings!.volume > 0) {
+      GameAudioManager.instance.play(_settings!.volume);
+    } else {
+      GameAudioManager.instance.stop();
+    }
+  }
+
+  @override
   void initState() {
     super.initState();
     _loadSentence();
@@ -92,6 +116,8 @@ class _GamePlayScreenState extends State<GamePlayScreen> {
 
   @override
   void dispose() {
+    _settings?.removeListener(_onSettingsChanged);
+    GameAudioManager.instance.stop();
     _timer?.cancel();
     _controller.dispose();
     _focusNode.dispose();
